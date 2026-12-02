@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – SMJ France</title>
+  <meta name="description" content="SMJ France : maintenance, dépannage, réparation, installation et rénovation d'ascenseurs, portails électriques et portes de garage motorisées. Intervention sous 24h.">
+  <link rel="icon" href="assets/images/Logo_SMJ.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="progress" id="progress"></div>
+
+  <!-- ===== En-tête / navigation ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__mark">SMJ</span>
+        <span class="logo__sub">France</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link">Accueil</a>
+        <a href="activites.html" class="nav__link">Nos activités</a>
+        <a href="decouvrir.html" class="nav__link">Nous découvrir</a>
+        <a href="contact.html" class="nav__link active" aria-current="page">Contact</a>
+        <a href="tel:0777206997" class="btn btn--gold btn--small nav__cta">07 77 20 69 97</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- ===== Contact ===== -->
+    <section class="section section--dark" id="contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Contact</p>
+          <h1 class="section__title">Parlons de <span class="gold">votre projet</span></h1>
+          <p class="section__lead">Une panne, un devis, une question ? Nous vous répondons sous 24h.</p>
+        </div>
+
+        <div class="contact">
+          <div class="contact__info reveal">
+            <div class="contact__item">
+              <span class="contact__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+              </span>
+              <div class="contact__body"><small>Téléphone</small><a href="tel:0777206997">07 77 20 69 97</a></div>
+              <button type="button" class="copy" data-copy="07 77 20 69 97" aria-label="Copier le numéro">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg>
+              </button>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/></svg>
+              </span>
+              <div class="contact__body"><small>E-mail</small><a href="mailto:SMJ.serviceclient@gmail.com">SMJ.serviceclient@gmail.com</a></div>
+              <button type="button" class="copy" data-copy="SMJ.serviceclient@gmail.com" aria-label="Copier l'adresse e-mail">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 01-1-1V4a1 1 0 011-1h10a1 1 0 011 1v1"/></svg>
+              </button>
+            </div>
+            <div class="contact__item">
+              <span class="contact__icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 10.4l3.5 2-.8 1.4L11 13V7h2z"/></svg>
+              </span>
+              <div class="contact__body"><small>Délai</small><span>Réponse et intervention sous 24h</span></div>
+            </div>
+            <img class="contact__card" src="assets/images/Info_SMJ.jpg" alt="Carte de visite SMJ France">
+          </div>
+
+          <form class="form reveal" id="contactForm">
+            <div class="form__row">
+              <label>Nom<input type="text" name="nom" required></label>
+              <label>Téléphone<input type="tel" name="telephone"></label>
+            </div>
+            <label>E-mail<input type="email" name="email" required></label>
+            <fieldset class="chips">
+              <legend>Équipement concerné</legend>
+              <label class="chip"><input type="radio" name="equipement" value="Ascenseur" checked><span>Ascenseur</span></label>
+              <label class="chip"><input type="radio" name="equipement" value="Portail électrique"><span>Portail électrique</span></label>
+              <label class="chip"><input type="radio" name="equipement" value="Porte de garage"><span>Porte de garage</span></label>
+              <label class="chip"><input type="radio" name="equipement" value="Autre"><span>Autre</span></label>
+            </fieldset>
+            <label>Message<textarea name="message" rows="5" maxlength="1000" required></textarea>
+              <span class="form__count" id="msgCount">0 / 1000</span>
+            </label>
+            <button type="submit" class="btn btn--gold">Envoyer la demande</button>
+            <p class="form__note">L'envoi ouvre votre messagerie avec la demande pré-remplie.</p>
+            <div class="form__success" id="formSuccess" role="status" hidden>
+              <strong>Merci !</strong> Votre messagerie s'est ouverte avec votre demande : il ne reste plus qu'à l'envoyer.
+            </div>
+          </form>
+        </div>
+
+        <!-- ===== Questions fréquentes ===== -->
+        <div class="faq reveal">
+          <h2 class="faq__title">Questions <span class="gold">fréquentes</span></h2>
+          <details class="faq__item">
+            <summary>Dans quel délai pouvez-vous intervenir ?</summary>
+            <p>Nous répondons à toute demande sous 24h et intervenons sous 24h.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Sur quels équipements intervenez-vous ?</summary>
+            <p>Ascenseurs, portails électriques et portes de garage motorisées.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Quels types de prestations proposez-vous ?</summary>
+            <p>Maintenance, dépannage, réparation, installation, rénovation et nettoyage.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Comment faire une demande ?</summary>
+            <p>Appelez le 07 77 20 69 97, écrivez à SMJ.serviceclient@gmail.com ou remplissez le formulaire ci-dessus en précisant l'équipement concerné.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+
+
+  <!-- ===== Pied de page ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__mark">SMJ</span>
+        <span class="logo__sub">France</span>
+      </a>
+      <p>Pour un quotidien en toute sécurité</p>
+      <p class="footer__small">© <span id="year"></span> SMJ France · N° SIRET : 988 701 884 00013 · <a href="mentions-legales.html" class="footer__link">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

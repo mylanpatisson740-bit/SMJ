@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMJ France – Ascenseurs, portails et portes de garage</title>
+  <meta name="description" content="SMJ France : maintenance, dépannage, réparation, installation et rénovation d'ascenseurs, portails électriques et portes de garage motorisées. Intervention sous 24h.">
+  <link rel="icon" href="assets/images/Logo_SMJ.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="progress" id="progress"></div>
+
+  <!-- ===== En-tête / navigation ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__mark">SMJ</span>
+        <span class="logo__sub">France</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link active" aria-current="page">Accueil</a>
+        <a href="activites.html" class="nav__link">Nos activités</a>
+        <a href="decouvrir.html" class="nav__link">Nous découvrir</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page page--home">
+    <!-- ===== Accueil ===== -->
+    <section class="hero" id="accueil">
+      <div class="hero__stripes hero__stripes--tl"></div>
+      <div class="hero__stripes hero__stripes--tr"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Ascenseurs · Portails · Portes de garage</p>
+          <h1 class="hero__title">Pour un quotidien <span class="gold">en toute sécurité</span></h1>
+          <p class="hero__lead">
+            SMJ France assure la maintenance, le dépannage, la réparation, l'installation
+            et la rénovation de vos ascenseurs, portails électriques et portes de garage motorisées.
+          </p>
+          <div class="hero__actions">
+            <a href="contact.html" class="btn btn--gold">Demander une intervention</a>
+            <a href="activites.html" class="btn btn--outline">Découvrir nos activités</a>
+          </div>
+          <ul class="hero__badges">
+            <li><strong data-count="24" data-suffix="h">24h</strong><span>Délai d'intervention</span></li>
+            <li><strong data-count="24" data-suffix="h">24h</strong><span>Délai de réponse</span></li>
+            <li><strong data-count="3">3</strong><span>Domaines d'expertise</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <img src="assets/images/Logo_SMJ.jpg" alt="Logo SMJ France – Pour un quotidien en toute sécurité">
+        </div>
+      </div>
+      <a href="#domaines" class="scroll-hint" aria-label="Voir la suite"><span></span></a>
+    </section>
+
+    <!-- ===== Bandeau défilant ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Maintenance</span><span>Dépannage</span><span>Réparation</span><span>Installation</span><span>Rénovation</span><span>Nettoyage</span><span>Intervention sous 24h</span>
+        <span>Maintenance</span><span>Dépannage</span><span>Réparation</span><span>Installation</span><span>Rénovation</span><span>Nettoyage</span><span>Intervention sous 24h</span>
+      </div>
+    </div>
+
+    <!-- ===== Nos domaines ===== -->
+    <section class="section" id="domaines">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Nos domaines</p>
+          <h2 class="section__title">Ce que nous <span class="gold">prenons en charge</span></h2>
+        </div>
+        <div class="bento">
+          <a href="activites.html" class="bento__item bento__item--big spotlight reveal">
+            <span class="bento__num">01</span>
+            <h3>Ascenseurs</h3>
+            <p>Entretien, dépannage et modernisation pour la sécurité et le confort des usagers.</p>
+            <span class="bento__arrow">→</span>
+          </a>
+          <a href="activites.html" class="bento__item bento__item--gate spotlight reveal">
+            <span class="bento__num">02</span>
+            <h3>Portails électriques</h3>
+            <p>Battants ou coulissants : pose, automatismes et réglages.</p>
+            <span class="bento__arrow">→</span>
+          </a>
+          <a href="activites.html" class="bento__item bento__item--garage spotlight reveal">
+            <span class="bento__num">03</span>
+            <h3>Portes de garage</h3>
+            <p>Sectionnelles, enroulables ou basculantes, motorisées.</p>
+            <span class="bento__arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Comment ça se passe ===== -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Comment ça se passe</p>
+          <h2 class="section__title">Trois étapes, <span class="gold">aucune attente</span></h2>
+        </div>
+        <ol class="steps">
+          <li class="step spotlight reveal">
+            <span class="step__num">1</span>
+            <h3>Vous nous contactez</h3>
+            <p>Par téléphone, par e-mail ou via le formulaire de contact.</p>
+          </li>
+          <li class="step spotlight reveal">
+            <span class="step__num">2</span>
+            <h3>Nous étudions votre besoin</h3>
+            <p>Nous vous répondons sous 24h pour comprendre la situation.</p>
+          </li>
+          <li class="step spotlight reveal">
+            <span class="step__num">3</span>
+            <h3>Nous intervenons</h3>
+            <p>Un technicien se déplace sous 24h pour remettre votre équipement en état.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Appel à l'action ===== -->
+    <section class="cta">
+      <div class="container cta__inner reveal">
+        <div>
+          <h2 class="cta__title">Une panne ? Un projet ?</h2>
+          <p>Parlons-en dès aujourd'hui, réponse garantie sous 24h.</p>
+        </div>
+        <div class="cta__actions">
+          <a href="tel:0777206997" class="btn btn--dark">Appeler le 07 77 20 69 97</a>
+          <a href="contact.html" class="btn btn--dark-outline">Écrire un message</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ===== Pied de page ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__mark">SMJ</span>
+        <span class="logo__sub">France</span>
+      </a>
+      <p>Pour un quotidien en toute sécurité</p>
+      <p class="footer__small">© <span id="year"></span> SMJ France · N° SIRET : 988 701 884 00013 · <a href="mentions-legales.html" class="footer__link">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
