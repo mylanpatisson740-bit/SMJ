@@ -703,6 +703,8 @@ body::after {
   font-size: .9rem;
 }
 .form__success strong { color: #7bd88f; }
+.form__success p { margin-bottom: 12px; }
+.form__success a { color: var(--gold); word-break: break-word; }
 
 /* FAQ */
 .faq { margin-top: 80px; max-width: 860px; }

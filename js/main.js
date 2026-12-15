@@ -142,7 +142,6 @@ if (message && msgCount) {
 // Formulaire : ouvre la messagerie avec la demande pré-remplie
 document.getElementById('contactForm')?.addEventListener('submit', e => {
   e.preventDefault();
-  document.getElementById('formSuccess').hidden = false;
   const data = new FormData(e.target);
   const subject = `Demande de contact – ${data.get('equipement')}`;
   const body =
@@ -151,6 +150,9 @@ document.getElementById('contactForm')?.addEventListener('submit', e => {
     `E-mail : ${data.get('email')}\n` +
     `Équipement : ${data.get('equipement')}\n\n` +
     `${data.get('message')}`;
+  // Solution de secours si aucune messagerie ne s'ouvre
+  document.getElementById('copyRequest').dataset.copy = `${subject}\n\n${body}`;
+  document.getElementById('formSuccess').hidden = false;
   window.location.href = `mailto:SMJ.serviceclient@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
 

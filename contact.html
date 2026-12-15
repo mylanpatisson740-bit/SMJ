@@ -92,10 +92,12 @@
             <label>Message<textarea name="message" rows="5" maxlength="1000" required></textarea>
               <span class="form__count" id="msgCount">0 / 1000</span>
             </label>
-            <button type="submit" class="btn btn--gold">Envoyer la demande</button>
-            <p class="form__note">L'envoi ouvre votre messagerie avec la demande pré-remplie.</p>
+            <button type="submit" class="btn btn--gold">Préparer mon e-mail</button>
+            <p class="form__note">Votre messagerie s'ouvre avec la demande déjà rédigée : il ne reste qu'à l'envoyer.</p>
             <div class="form__success" id="formSuccess" role="status" hidden>
-              <strong>Merci !</strong> Votre messagerie s'est ouverte avec votre demande : il ne reste plus qu'à l'envoyer.
+              <p><strong>Dernière étape :</strong> envoyez l'e-mail qui vient de s'ouvrir dans votre messagerie. Votre demande ne nous parvient qu'à ce moment-là.</p>
+              <p>Rien ne s'est ouvert ? Copiez votre demande et envoyez-la à <a href="mailto:SMJ.serviceclient@gmail.com">SMJ.serviceclient@gmail.com</a>, ou appelez le <a href="tel:0777206997">07 77 20 69 97</a>.</p>
+              <button type="button" class="btn btn--outline btn--small" id="copyRequest" data-copy="">Copier ma demande</button>
             </div>
           </form>
         </div>
