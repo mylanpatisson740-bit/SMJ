@@ -26,8 +26,11 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
 }));
 
 // Transition en fondu lors du passage à une autre page du site
-document.querySelectorAll('a[href$=".html"]').forEach(link => link.addEventListener('click', e => {
+// (en ligne, Netlify raccourcit les liens : « /contact » au lieu de « contact.html »)
+document.querySelectorAll('a[href]').forEach(link => link.addEventListener('click', e => {
   if (reduceMotion || e.ctrlKey || e.metaKey || e.shiftKey || link.target === '_blank') return;
+  const url = new URL(link.href, location.href);
+  if (url.origin !== location.origin || url.hash || /^(tel|mailto):/.test(link.getAttribute('href'))) return;
   if (link.getAttribute('aria-current') === 'page') return;
   e.preventDefault();
   document.body.classList.add('leaving');
