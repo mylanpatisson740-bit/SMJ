@@ -810,7 +810,7 @@ body::after {
 /* ===== Responsive ===== */
 @media (max-width: 1000px) {
   .services { grid-template-columns: 1fr; gap: 20px; clip-path: none; }
-  .services__highlight { justify-self: start; margin-right: 0; }
+  .services__highlight { justify-self: start; margin-right: 0; white-space: normal; }
 }
 
 @media (max-width: 900px) {
